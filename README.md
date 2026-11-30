@@ -36,5 +36,6 @@ The Student Notes Sharing System is a web-based application that allows students
 College DBMS Project
 
 ## Developed By
-Student Project Team
+vaibhavi kumbhare
+
 
